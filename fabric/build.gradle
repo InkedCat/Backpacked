@@ -39,6 +39,7 @@ dependencies {
     runtimeOnly "mezz.jei:jei-${jei_minecraft_version}-fabric-api:${jei_version}"
 
     // Integrations
+    compileOnly "curse.maven:universal-graves-497175:7916427"
     //modCompileOnly "curse.maven:youre-in-grave-danger-544912:6684160"
 }
 

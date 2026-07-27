@@ -3,6 +3,7 @@ package com.mrcrayfish.backpacked;
 import com.mrcrayfish.backpacked.common.WanderingTraderEvents;
 import com.mrcrayfish.backpacked.common.backpack.loader.BackpackLoader;
 import com.mrcrayfish.backpacked.core.ModPointOfInterests;
+import com.mrcrayfish.backpacked.integration.UniversalGravesSupport;
 import com.mrcrayfish.backpacked.integration.YoureInGraveDangerSupport;
 import com.mrcrayfish.backpacked.mixin.PoiTypesAccessor;
 import com.mrcrayfish.framework.FrameworkSetup;
@@ -44,6 +45,11 @@ public class Backpacked implements ModInitializer
         if(FabricLoader.getInstance().isModLoaded("yigd"))
         {
             YoureInGraveDangerSupport.init();
+        }
+
+        if(FabricLoader.getInstance().isModLoaded("universal-graves"))
+        {
+            UniversalGravesSupport.init();
         }
     }
 }
